@@ -21,35 +21,29 @@ public class CalculadoraDeDespesas {
             System.out.print("Escolha uma opção: ");
 
             opcao = scanner.nextInt();
-            scanner.nextLine(); // Limpa o buffer
+            scanner.nextLine();
 
             switch (opcao) {
                 case 1:
-                    // 1. A Recepcionista faz as perguntas com o Scanner
                     System.out.print("Digite a descrição da despesa (ex: Conta de Luz): ");
                     String desc = scanner.nextLine();
 
                     System.out.print("Digite o valor: R$ ");
                     double valor = scanner.nextDouble();
-                    scanner.nextLine(); // Limpa o buffer de novo porque leu um número!
+                    scanner.nextLine();
 
                     System.out.print("Digite a categoria (ex: Moradia): ");
                     String cat = scanner.nextLine();
 
-                    // 2. Ela preenche o papel (Cria o objeto Despesa)
                     Despesa novaDespesa = new Despesa(desc, valor, cat);
-
-                    // 3. Ela entrega o papel para o Armário guardar (Chama o Gerenciador)
                     meuGerenciador.adicionarDespesa(novaDespesa);
                     break;
 
                 case 2:
-                    // Aqui a Recepcionista só pede pro Armário mostrar o que tem dentro
                     meuGerenciador.listarDespesas();
                     break;
 
                 case 3:
-                    // Chamamos o método do gerenciador que calcula e já imprimimos na tela
                     double totalGasto = meuGerenciador.calcularTotal();
                     System.out.printf("Total acumulado de despesas: R$ %.2f\n", totalGasto);
                     break;
