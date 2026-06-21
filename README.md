@@ -1,15 +1,15 @@
-# 💰 Domestic Expense Calculator (Gerenciador de Despesas)
+# Gerenciador de Despesas
 
 Este é um sistema de console robusto para o gerenciamento de finanças e despesas domésticas, desenvolvido em **Java**. O projeto foi estruturado seguindo as melhores práticas da Programação Orientada a Objetos (POO), garantindo a separação de responsabilidades e a escalabilidade do código.
 
-## 🎯 Funcionalidades
+##  Funcionalidades
 
 - **Adicionar Despesa:** Permite ao usuário cadastrar um gasto informando a descrição, o valor (R$) e a categoria (ex: Moradia, Alimentação, Lazer).
 - **Listar Despesas:** Exibe na tela todas as despesas atualmente salvas no sistema de forma formatada.
 - **Calcular Total Acumulado:** Percorre todo o histórico de gastos, realiza a soma dos valores e exibe o saldo total gasto pelo usuário.
 - **Interface Interativa:** Menu dinâmico em console de fácil navegação que permanece ativo até a escolha expressa de saída pelo usuário.
 
-## 🧠 Conceitos de Engenharia de Software Aplicados
+##  Conceitos de Engenharia de Software Aplicados
 
 Embora seja um sistema executado via console, a arquitetura foi desenhada simulando o padrão de mercado para aplicações comerciais:
 
@@ -24,7 +24,7 @@ Embora seja um sistema executado via console, a arquitetura foi desenhada simula
 - **Linguagem:** Java (Java SE)
 - **IDE Utilizada:** IntelliJ IDEA / Eclipse
 
-## 💻 Como Executar o Projeto
+## Como Executar o Projeto
 
 1. Certifique-se de ter o **Java JDK** instalado na sua máquina.
    2. Clone este repositório para o seu ambiente local:
